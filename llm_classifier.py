@@ -75,7 +75,9 @@ def classificar(cliente: OpenAI, texto: str) -> tuple[Classificacao, int, int]:
         raise ValueError(f"Saída fora do schema: {e} | bruto={conteudo[:200]!r}")
 
     uso = resposta.usage
-    return classificacao, uso.prompt_tokens, uso.completion_tokens
+    prompt_tokens = uso.prompt_tokens if uso is not None else 0
+    completion_tokens = uso.completion_tokens if uso is not None else 0
+    return classificacao, prompt_tokens, completion_tokens
 
 
 def main() -> None:
