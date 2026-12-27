@@ -1,5 +1,7 @@
 # llm-structured-output
 
+[![CI](https://github.com/M2-Labor/snippet_llm-structured-output/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_llm-structured-output/actions/workflows/ci.yml)
+
 Chama LLM via API REST com saída estruturada em JSON e valida o contrato com Pydantic.
 
 O modelo documentado como padrão é o `nvidia/nemotron-3.5-super-vl:free` (gratuito, 1M de contexto).
