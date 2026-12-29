@@ -4,6 +4,13 @@
 
 Chama LLM via API REST com saída estruturada em JSON e valida o contrato com Pydantic.
 
+## Em 30 segundos
+
+- **Problema:** saída de LLM em texto livre quebra o contrato que a aplicação espera.
+- **Decisão:** exigir JSON do modelo, validar com Pydantic e tratar falha/JSON inválido com fallback explícito.
+- **Prova:** chamada OpenRouter + validação de schema + testes offline.
+- **Limitação:** valida estrutura, não qualidade semântica do conteúdo.
+
 O modelo documentado como padrão é o `nvidia/nemotron-3.5-super-vl:free` (gratuito, 1M de contexto).
 Para os testes iniciais, foi usado o `deepseek/deepseek-v4.1-flash-1214` (também compatível com `json_object`).
 
