@@ -1,6 +1,7 @@
 # llm-structured-output
 
 [![CI](https://github.com/M2-Labor/snippet_llm-structured-output/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_llm-structured-output/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-8%20passed-brightgreen) ![PoC](https://img.shields.io/badge/PoC-validado-blue)
 
 Chama LLM via API REST com saída estruturada em JSON e valida o contrato com Pydantic.
 
