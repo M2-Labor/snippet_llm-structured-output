@@ -1,4 +1,4 @@
-name: CI
+name: CI 03/09 - llm-structured-output
 
 on:
   push:

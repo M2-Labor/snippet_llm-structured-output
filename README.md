@@ -14,6 +14,14 @@ Crie a chave em <https://openrouter.ai/keys>.
 
 ## Rodar
 
+Modo automático (cria `.venv`, instala `requirements.txt` e roda):
+
+```bash
+python run.py
+```
+
+Ou manual:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -67,7 +75,7 @@ capturou a urgência implícita do verbo "cancelar" + "hoje".
 Isso não é bug do código: é limitação do modelo/prompt. Próximos passos naturais:
 
 - **Melhorar o prompt**: adicionar few-shot com exemplo de cancelamento → `urgente`
-- **Comparar prompts** (vem no snippet 04): medir se v2 acerta 5/5
+- **Comparar prompts** (vem no `prompt-ab-test`): medir se v2 acerta 5/5
 - **Trocar de modelo**: testar Nemotron ou outro e comparar acurácia
 - **Adicionar campo `justificativa`** no schema: força o modelo a "pensar" antes de classificar
 
@@ -79,7 +87,7 @@ em vez de aceitar o que a IA devolveu.
 - 4/5 de acurácia no teste atual (ver análise acima)
 - Sem retry automático em rate limit (`429`)
 - Sem cache de chamadas idênticas
-- Sem comparação entre prompts (vem no snippet 04)
+- Sem comparação entre prompts (vem no `prompt-ab-test`)
 - Schema fixo (não parametrizado)
 - O modelo pode incluir texto de raciocínio antes do JSON ou ignorar o `response_format`; o `_extrair_json` e o Pydantic lidam com isso, mas não é garantia total
 
